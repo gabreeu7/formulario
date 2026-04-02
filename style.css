@@ -1,0 +1,85 @@
+/* Fundo da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    margin: 0;
+}
+
+/* Formulário */
+form {
+    background: white;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Títulos das seções */
+legend {
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+/* Agrupamento */
+fieldset {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    padding: 15px;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+}
+
+/* Inputs gerais */
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+/* Radio e checkbox não ficam esticados */
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+/* Range mais bonito */
+input[type="range"] {
+    width: 100%;
+}
+
+/* Botões */
+button {
+    width: 48%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Botão enviar */
+button[type="submit"] {
+    background-color: #28a745;
+    color: white;
+}
+
+/* Botão limpar */
+button[type="reset"] {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Efeito ao passar o mouse */
+button:hover {
+    opacity: 0.9;
+}

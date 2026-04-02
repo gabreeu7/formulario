@@ -1,0 +1,88 @@
+=<!DOCTYPE html>
+<html>
+<head>
+    <title>Cadastro de Usuário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form method="POST">
+
+        <fieldset>
+            <legend>Dados pessoais</legend>
+
+            <label for="nome">Nome completo:</label><br>
+            <input type="text" id="nome" name="nome" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email"><br><br>
+
+            <label for="senha">Senha:</label><br>
+            <input type="password" id="senha" name="senha"><br><br>
+
+            <label for="data">Data de nascimento:</label><br>
+            <input type="date" id="data" name="data"><br><br>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Informações adicionais</legend>
+
+            <label>Gênero:</label><br>
+            <input type="radio" name="genero" value="masculino"> Masculino
+            <input type="radio" name="genero" value="feminino"> Feminino
+            <input type="radio" name="genero" value="outro"> Outro<br><br>
+
+            <label>Interesses:</label><br>
+            <input type="checkbox" name="interesses" value="tecnologia"> Tecnologia
+            <input type="checkbox" name="interesses" value="esportes"> Esportes
+            <input type="checkbox" name="interesses" value="musica"> Música
+            <input type="checkbox" name="interesses" value="jogos"> Jogos<br><br>
+
+            <label for="pais">País:</label><br>
+            <select id="pais" name="pais">
+                <option value="">Selecione</option>
+                <option value="brasil">Brasil</option>
+                <option value="argentina">Argentina</option>
+                <option value="eua">Estados Unidos</option>
+            </select><br><br>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Outros campos</legend>
+
+            <label for="foto">Foto de perfil:</label><br>
+            <input type="file" id="foto" name="foto"><br><br>
+
+            <label for="cor">Cor favorita:</label><br>
+            <input type="color" id="cor" name="cor"><br><br>
+
+            <label for="nivel">Nível de satisfação:</label><br>
+            <input type="range" id="nivel" name="nivel" min="0" max="10"><br><br>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Mensagem</legend>
+
+            <label for="mensagem">Mensagem:</label><br>
+            <textarea id="mensagem" name="mensagem"></textarea><br><br>
+
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpar</button>
+
+    </form>
+
+</body>
+</html>
